@@ -465,7 +465,10 @@ IntraMind demonstrates practical implementation of AI-powered application develo
 
 ---
 
-## 👩‍💻 Author
+<img width="1788" height="979" alt="chat-intramind" src="https://github.com/user-attachments/assets/14747b0a-b3d8-49ce-92f5-3d6bdae1b3c3" />
+<img width="1779" height="965" alt="documents-intramind" src="https://github.com/user-attachments/assets/fe3bab7d-e86e-4ffb-b107-6259d52621e4" />
+
+
 
 Developed as a practical AI engineering project to explore the integration of modern LLM technologies, RAG architectures, vector databases, and full-stack development.
 
