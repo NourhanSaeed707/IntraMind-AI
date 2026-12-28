@@ -1,0 +1,3 @@
+const API=process.env.NEXT_PUBLIC_API_URL||'http://localhost:4000/api';
+export function token(){if(typeof window==='undefined')return '';return localStorage.getItem('intramind_token')||''}
+export async function api(path:string,options:RequestInit={}){const headers=new Headers(options.headers);headers.set('Authorization',`Bearer ${token()}`);if(options.body && !(options.body instanceof FormData))headers.set('Content-Type','application/json');const res=await fetch(`${API}${path}`,{...options,headers,cache:'no-store'});const data=await res.json().catch(()=>({message:'Unexpected server response'}));if(!res.ok)throw new Error(data.message||'Request failed');return data;}

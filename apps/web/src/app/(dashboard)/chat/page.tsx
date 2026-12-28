@@ -1,0 +1,1 @@
+import {ChatPanel} from '@/components/chat-panel';export default function EmployeeChat(){return <><div className="mb-5"><p className="text-sm text-blue-600">EMPLOYEE WORKSPACE</p><h1 className="text-3xl font-bold">Ask IntraMind</h1><p className="mt-1 text-slate-500">Ask about company policies, procedures, or Egyptian labour law.</p></div><ChatPanel/></>}

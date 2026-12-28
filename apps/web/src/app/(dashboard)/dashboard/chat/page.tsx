@@ -1,0 +1,1 @@
+import {ChatPanel} from '@/components/chat-panel';export default function AdminChat(){return <><div className="mb-5"><p className="text-sm text-blue-600">ASSISTANT PLAYGROUND</p><h1 className="text-3xl font-bold">Test your knowledge assistant</h1><p className="mt-1 text-slate-500">Ask questions and inspect which sources support the answer.</p></div><ChatPanel/></>}
